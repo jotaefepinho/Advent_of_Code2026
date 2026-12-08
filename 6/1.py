@@ -2,6 +2,7 @@
 
 from collections import defaultdict, deque
 from pathlib import Path
+import sys
 
 
 def distances_from(start, connections):
@@ -52,5 +53,4 @@ def find_center(lines):
 
 
 if __name__ == "__main__":
-    with Path(__file__).with_name("6.in").open() as file:
-        print(find_center(file))
+    print(find_center(sys.stdin))

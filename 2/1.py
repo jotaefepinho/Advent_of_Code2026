@@ -1,8 +1,7 @@
+import sys
 total = 0
-file = input()
 
-with open(file, 'r') as f:
-    data = f.read().strip()
+data = sys.stdin.read().strip()
 
 pattern = 'roygbv'
 curr = 0

@@ -2,6 +2,7 @@
 
 from fractions import Fraction
 from pathlib import Path
+import sys
 
 
 def find_x(lines):
@@ -64,6 +65,5 @@ def find_x(lines):
 
 
 if __name__ == "__main__":
-    with Path(__file__).with_name("7.in").open() as file:
-        x, y = find_x(file)
-        print(f"{x},{y}")
+    x, y = find_x(sys.stdin)
+    print(f"{x},{y}")

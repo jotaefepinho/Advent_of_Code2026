@@ -2,7 +2,7 @@
 
 from math import isqrt
 from pathlib import Path
-
+import sys
 
 def letter_at(seed, index):
     while index >= len(seed):
@@ -28,5 +28,4 @@ def find_password(lines):
 
 
 if __name__ == "__main__":
-    with Path(__file__).with_name("8.in").open() as file:
-        print(find_password(file))
+    print(find_password(sys.stdin))

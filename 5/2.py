@@ -1,9 +1,9 @@
 # Advent of Code 2026 - Day 5
 
 from collections import deque
+import sys
 
-with open("5.in", "r") as file:
-    buttons = file.read().split()
+buttons = sys.stdin.read().split()
 
 # Remove the square brackets from each button
 buttons = [button[1:-1] for button in buttons]

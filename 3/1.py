@@ -1,10 +1,10 @@
+import sys
 grid = []
 
 # Read all lines from the input
-with open("3.in") as f:
-    for line in f:
-        if line.strip():
-            grid.append(line.strip())
+for line in sys.stdin:
+    if line.strip():
+        grid.append(line.strip())
 
 # Size of matrix is number of rows (lines) x number of columns (chars in each line)
 rows = len(grid)

@@ -3,7 +3,7 @@
 from collections import defaultdict, deque
 from itertools import product
 from pathlib import Path
-
+import sys
 
 def distances_from(start, connections):
     distances = {start: 0}
@@ -73,6 +73,5 @@ def find_coordinates(lines, anchors, target):
 
 if __name__ == "__main__":
     anchors = {"1": (47, 30), "2": (29, 59), "3": (56, 35)}
-    with Path(__file__).with_name("6.in").open() as file:
-        x, y = find_coordinates(file, anchors, "2026")
-        print(f"{x},{y}")
+    x, y = find_coordinates(sys.stdin, anchors, "2026")
+    print(f"{x},{y}")

@@ -1,8 +1,8 @@
 from collections import Counter
 import math
+import sys
 
-with open('input1.txt') as f:
-    x = [int(line) for line in f]
+x = [int(line) for line in sys.stdin]
 
 cnt = Counter(x)
 

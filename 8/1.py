@@ -1,7 +1,7 @@
 # Advent of Code 2026 - Day 8, Part 1
 
 from pathlib import Path
-
+import sys
 
 def find_password(lines):
     parameters = dict(line.strip().split(": ", 1) for line in lines if line.strip())
@@ -20,5 +20,4 @@ def find_password(lines):
 
 
 if __name__ == "__main__":
-    with Path(__file__).with_name("8.in").open() as file:
-        print(find_password(file))
+    print(find_password(sys.stdin))

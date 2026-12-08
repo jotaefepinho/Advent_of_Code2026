@@ -2,7 +2,7 @@
 
 from fractions import Fraction
 from pathlib import Path
-
+import sys
 
 def find_shovel(lines):
     instructions = dict(line.strip().split(" is ", 1) for line in lines if line.strip())
@@ -34,6 +34,5 @@ def find_shovel(lines):
 
 
 if __name__ == "__main__":
-    with Path(__file__).with_name("7.in").open() as file:
-        x, y = find_shovel(file)
-        print(f"{x},{y}")
+    x, y = find_shovel(sys.stdin)
+    print(f"{x},{y}")

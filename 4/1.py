@@ -28,10 +28,9 @@ def min_instructions(barcode):
         if valid:
             return length
 
-
+import sys
 # Read the puzzle input
-with open("4.in", "r") as file:
-    barcodes = file.read().splitlines()
+barcodes = sys.stdin.read().splitlines()
 
 total = 0
 
